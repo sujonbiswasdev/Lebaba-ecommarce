@@ -1,4 +1,4 @@
-const BASE_URL = "https://final-libaba-client.vercel.app"
+const BASE_URL = "http://localhost:5173"
 
 module.exports = {
     BASE_URL
